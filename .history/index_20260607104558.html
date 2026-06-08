@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Taller de Motocicletas</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="ventana">
+
+        <div class="barra-superior">
+            🏍️ Sistema de Taller de Motocicletas - Inicio de Sesión
+        </div>
+
+        <h1>INICIO DE SESIÓN</h1>
+
+        <div class="contenedor-login">
+
+            <!-- PANEL IZQUIERDO -->
+
+            <div class="panel-logo">
+
+                <img src="img/logo.png" alt="Logo">
+
+                <h2>
+                    Sistema de Gestión
+                    <br>
+                    para Talleres de Motos
+                </h2>
+
+            </div>
+
+            <!-- PANEL CENTRAL -->
+
+            <div class="panel-formulario">
+
+                <div class="grupo">
+
+                    <label>Usuario</label>
+
+                    <select id="usuario">
+                        <option value="">Seleccione...</option>
+                    </select>
+
+                </div>
+
+                <div class="grupo">
+
+                    <label>Contraseña</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Ingrese contraseña">
+
+                </div>
+
+                <div class="grupo">
+
+                    <label>Rol / Perfil</label>
+
+                    <select id="rol">
+                        <option>ASESOR</option>
+                        <option>ALMACENERO</option>
+                        <option>ADMINISTRADOR</option>
+                        <option>GERENTE</option>
+                    </select>
+
+                </div>
+
+                <div class="recordar">
+
+                    <input type="checkbox" id="recordar">
+
+                    <label for="recordar">
+                        Recordar sesión
+                    </label>
+
+                </div>
+
+                <div id="mensaje"></div>
+
+            </div>
+
+            <!-- PANEL DERECHO -->
+
+            <div class="panel-botones">
+
+                <button
+                    class="btn-ingresar"
+                    onclick="ingresar()">
+
+                    🔑 Ingresar
+
+                </button>
+
+                <button
+                    class="btn-salir"
+                    onclick="salirSistema()">
+
+                    ❌ Salir
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="pie">
+
+            © 2024 Sistema de Taller de Motocicletas
+
+            <span>
+                Versión 1.0
+            </span>
+
+        </div>
+
+    </div>
+
+    <script src="login.js"></script>
+
+</body>
+
+</html>

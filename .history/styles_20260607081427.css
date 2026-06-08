@@ -1,0 +1,59 @@
+body{
+    font-family: Tahoma;
+    background:#dbe8f7;
+}
+
+.ventana{
+    width:1200px;
+    margin:auto;
+    background:white;
+    border:2px solid #9fb5d1;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    color:#003399;
+}
+
+.contenedor-login{
+    display:flex;
+    gap:20px;
+}
+
+.panel-logo{
+    width:300px;
+    border:1px solid #ccc;
+    padding:20px;
+    text-align:center;
+}
+
+.panel-formulario{
+    flex:1;
+    border:1px solid #ccc;
+    padding:20px;
+}
+
+.panel-formulario label{
+    display:block;
+    color:green;
+    font-weight:bold;
+    margin-top:15px;
+}
+
+.panel-formulario input,
+.panel-formulario select{
+    width:100%;
+    height:35px;
+}
+
+.panel-botones{
+    width:200px;
+}
+
+.panel-botones button{
+    width:100%;
+    height:70px;
+    margin-bottom:20px;
+    font-size:18px;
+}

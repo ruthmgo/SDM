@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Punto de Venta</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="ventana">
+
+<div class="barra-superior">
+Punto de Venta
+</div>
+
+<h1>PUNTO DE VENTA</h1>
+
+<!-- CABECERA -->
+
+<div class="cabecera-venta">
+
+<div>
+
+<label>N° Venta</label>
+<input type="text" id="numeroVenta">
+
+</div>
+
+<div>
+
+<label>Fecha</label>
+<input type="date" id="fechaVenta">
+
+</div>
+
+<div>
+
+<label>Cliente</label>
+<select id="clienteVenta"></select>
+
+</div>
+
+</div>
+
+<!-- BUSQUEDA -->
+
+<div class="busqueda-articulo">
+
+<input
+type="text"
+id="codigoArticulo"
+placeholder="Código artículo">
+
+<button onclick="buscarArticulo()">
+🔍 Buscar
+</button>
+
+<input
+type="text"
+id="descripcionArticulo"
+readonly>
+
+<input
+type="number"
+id="cantidadArticulo"
+value="1">
+
+<button onclick="agregarArticulo()">
+➕ Agregar
+</button>
+
+</div>
+
+<!-- DETALLE -->
+
+<table id="tablaVenta">
+
+<thead>
+
+<tr>
+
+<th>Código</th>
+<th>Descripción</th>
+<th>Cantidad</th>
+<th>Precio</th>
+<th>Subtotal</th>
+<th>Acción</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+</tbody>
+
+</table>
+
+<!-- TOTALES -->
+
+<div class="totales">
+
+<div>
+
+<label>Subtotal</label>
+
+<input
+type="text"
+id="subtotal"
+readonly>
+
+</div>
+
+<div>
+
+<label>IGV (18%)</label>
+
+<input
+type="text"
+id="igv"
+readonly>
+
+</div>
+
+<div>
+
+<label>Total</label>
+
+<input
+type="text"
+id="total"
+readonly>
+
+</div>
+
+</div>
+
+<!-- BOTONES -->
+
+<div class="barra-botones">
+
+<button onclick="guardarVenta()">
+💾 Guardar
+</button>
+
+<button onclick="limpiarVenta()">
+🧹 Limpiar
+</button>
+
+<button onclick="window.print()">
+🖨 Imprimir
+</button>
+
+<button onclick="window.location='orden_servicio.html'">
+📋 Orden Servicio
+</button>
+
+</div>
+
+</div>
+
+<script src="ventas.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Clientes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="ventana">
+
+    <div class="barra-superior">
+        Registro de Clientes
+    </div>
+
+    <h1>REGISTRO DE CLIENTES</h1>
+
+    <div class="clientes-grid">
+
+        <div class="panel-datos">
+
+            <h3>Datos Personales</h3>
+
+            <label>Código Cliente</label>
+            <input type="text" id="codigo">
+
+            <label>Nombres</label>
+            <input type="text" id="nombres">
+
+            <label>Apellidos</label>
+            <input type="text" id="apellidos">
+
+            <label>DNI / RUC</label>
+            <input type="text" id="dni">
+
+            <label>Fecha Nacimiento</label>
+            <input type="date" id="fecha">
+
+            <label>Género</label>
+            <select id="genero">
+                <option>FEMENINO</option>
+                <option>MASCULINO</option>
+            </select>
+
+            <label>Estado Civil</label>
+            <select id="estadoCivil">
+                <option>SOLTERO(A)</option>
+                <option>CASADO(A)</option>
+                <option>VIUDO(A)</option>
+            </select>
+
+        </div>
+
+        <div class="panel-contacto">
+
+            <h3>Datos de Contacto</h3>
+
+            <label>Teléfono</label>
+            <input type="text" id="telefono">
+
+            <label>Celular</label>
+            <input type="text" id="celular">
+
+            <label>Correo Electrónico</label>
+            <input type="email" id="correo">
+
+            <label>Dirección</label>
+            <input type="text" id="direccion">
+
+            <label>Referencia</label>
+            <input type="text" id="referencia">
+
+        </div>
+
+        <div class="panel-foto">
+
+            <h3>Imagen Cliente</h3>
+
+            <img src="img/cliente.png" id="fotoCliente">
+
+            <input type="file" id="foto">
+
+        </div>
+
+    </div>
+
+    <div class="barra-botones">
+
+        <button onclick="nuevoCliente()">➕ Nuevo</button>
+
+        <button onclick="guardarCliente()">💾 Guardar</button>
+
+        <button onclick="eliminarCliente()">🗑 Eliminar</button>
+
+        <button onclick="buscarCliente()">🔍 Buscar</button>
+
+        <button onclick="limpiarCliente()">🧹 Limpiar</button>
+
+        <button onclick="window.location='articulos.html'">
+            ➜ Artículos
+        </button>
+
+    </div>
+
+</div>
+
+<script src="clientes.js"></script>
+
+</body>
+</html>

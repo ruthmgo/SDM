@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Artículos / Mercadería / Insumos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="ventana">
+
+    <div class="barra-superior">
+        Maestro de Artículos / Insumos / Mercadería
+    </div>
+
+    <h1>ARTÍCULOS / MERCADERÍA / INSUMOS</h1>
+
+    <div class="articulos-grid">
+
+        <!-- COLUMNA IZQUIERDA -->
+
+        <div>
+
+            <label>Código</label>
+            <input type="text" id="codigo">
+
+            <label>Código Alternativo</label>
+            <input type="text" id="codigoAlternativo">
+
+            <label>Familia</label>
+            <select id="familia">
+                <option>FILTROS</option>
+                <option>ACEITES</option>
+                <option>BUJÍAS</option>
+                <option>FRENOS</option>
+                <option>ACCESORIOS</option>
+            </select>
+
+            <label>Marca</label>
+            <select id="marca">
+                <option>HONDA</option>
+                <option>YAMAHA</option>
+                <option>NGK</option>
+                <option>MOTUL</option>
+            </select>
+
+            <label>Ubicación</label>
+            <input type="text" id="ubicacion">
+
+        </div>
+
+        <!-- COLUMNA CENTRO -->
+
+        <div>
+
+            <label>Descripción del Insumo</label>
+            <input type="text" id="descripcion">
+
+            <label>Sub Familia</label>
+            <select id="subfamilia">
+                <option>FILTRO DE ACEITE</option>
+                <option>ACEITE MOTOR</option>
+                <option>BUJÍA</option>
+            </select>
+
+            <label>Unidad de Medida</label>
+            <select id="unidad">
+                <option>UNIDAD</option>
+                <option>LITRO</option>
+                <option>BOTELLA</option>
+                <option>CAJA</option>
+            </select>
+
+            <label>Moneda</label>
+            <select id="moneda">
+                <option>SOLES</option>
+                <option>DÓLARES</option>
+            </select>
+
+            <label>Peso por Unidad (Kg)</label>
+            <input type="number" id="peso">
+
+        </div>
+
+        <!-- COLUMNA DERECHA -->
+
+        <div class="panel-foto">
+
+            <h3>Imagen del Artículo</h3>
+
+            <img src="img/repuesto.png"
+                 id="imagenArticulo">
+
+            <input
+                type="file"
+                id="fotoArticulo">
+
+        </div>
+
+    </div>
+
+    <!-- STOCK -->
+
+    <div class="stocks">
+
+        <div>
+
+            <label>Stock Mínimo</label>
+            <input type="number" id="stockMin">
+
+        </div>
+
+        <div>
+
+            <label>Stock Máximo</label>
+            <input type="number" id="stockMax">
+
+        </div>
+
+        <div>
+
+            <label>Stock Actual</label>
+            <input type="number" id="stockActual">
+
+        </div>
+
+    </div>
+
+    <!-- PRECIOS -->
+
+    <div class="precios">
+
+        <div>
+
+            <label>Precio Costo</label>
+            <input type="number"
+                   id="precioCosto"
+                   step="0.01">
+
+        </div>
+
+        <div>
+
+            <label>Precio Venta</label>
+            <input type="number"
+                   id="precioVenta"
+                   step="0.01">
+
+        </div>
+
+    </div>
+
+    <label>Proveedor</label>
+
+    <input
+        type="text"
+        id="proveedor"
+        class="ancho-completo">
+
+    <!-- BOTONES -->
+
+    <div class="barra-botones">
+
+        <button onclick="nuevoArticulo()">
+            ➕ Nuevo
+        </button>
+
+        <button onclick="guardarArticulo()">
+            💾 Guardar
+        </button>
+
+        <button onclick="eliminarArticulo()">
+            🗑 Eliminar
+        </button>
+
+        <button onclick="buscarArticulo()">
+            🔍 Buscar
+        </button>
+
+        <button onclick="imprimirArticulo()">
+            🖨 Imprimir
+        </button>
+
+        <button onclick="window.location='ventas.html'">
+            ➜ Punto de Venta
+        </button>
+
+    </div>
+
+</div>
+
+<script src="articulos.js"></script>
+
+</body>
+</html>

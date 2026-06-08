@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sistema de Taller de Motocicletas</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<div class="ventana">
+
+    <h1>INICIO DE SESIÓN</h1>
+
+    <div class="contenedor-login">
+
+        <div class="panel-logo">
+            <img src="img/logo.png" width="180">
+            <h2>Sistema de Gestión para Talleres de Motos</h2>
+        </div>
+
+        <div class="panel-formulario">
+
+            <label>Usuario</label>
+            <select id="usuario">
+                <option>asesor1</option>
+                <option>admin</option>
+            </select>
+
+            <label>Contraseña</label>
+            <input type="password" id="password">
+
+            <label>Rol / Perfil</label>
+            <select id="rol">
+                <option>ASESOR</option>
+                <option>ADMINISTRADOR</option>
+            </select>
+
+            <div>
+                <input type="checkbox">
+                Recordar sesión
+            </div>
+
+        </div>
+
+        <div class="panel-botones">
+
+            <button onclick="ingresar()">
+                🔑 Ingresar
+            </button>
+
+            <button>
+                ❌ Salir
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/login.js"></script>
+
+</body>
+</html>
